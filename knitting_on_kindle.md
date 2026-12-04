@@ -73,7 +73,7 @@ It's scarier saying someone is going to have to learn a new language, but it's l
 >**A note on images**
 >>For creating epubs, it is best to put in vector files (```.svg```) because those images are made up of a bunch of infinitely scaleable points (vectors). Normally, images are made of pixels (rasters), which can degrade the image pretty easily if it gets stretched out or zoomed in very closely. For project images, it may be unavoidable and you will have to use a rastered image.
 >>
->>I like to use vectors for lace charts, line diagrams, stitch keys, and construction instructions (if able). [This is a very basic free one](https://picsvg.com/) I like to use that works in a pinch with only one color. If you don't like the first result, keep playing with the filters. [^img]
+>>I like to use vectors for lace charts, line diagrams, stitch keys[^stk], and construction instructions (if able). [This is a very basic free one](https://picsvg.com/) I like to use that works in a pinch with only one color. If you don't like the first result, keep playing with the filters. [^img]
 
 
 
@@ -108,7 +108,10 @@ Exit Koreader on your device and plug it in to your computer. Connect to the doc
 [^1]: This article was written with the assistance of GenAI for techincal coding aspects outside of the writer's knowledge. 
 [^2]: IF YOU DO NOT HAVE HOMEBREW INSTALLED, THIS WILL NOT WORK. Run ```/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"``` before all of this. Hit enter to execute the command.
 
+[^stk]: [Stitch Fiddle](stitchfiddle.com) is a great resource for creating your own charts with personalized stitch keys for each chart.
+
 [^img]: If you would like more information on vectors versus rasters, [this link](https://www.geeksforgeeks.org/computer-graphics/vector-vs-raster-graphics/) should provide image examples and a deeper explanation.
+
 
 [^md]: I'll provide a template for one, but here's a link for another [YAML example](https://pandoc.org/demo/example33/11.1-epub-metadata.html) and a [pandoc manual from Universitat de Valencia](https://www.uv.es/wiki/pandoc_manual_2.7.3.wiki?170)
 ```>
