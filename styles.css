@@ -8,6 +8,7 @@
   --mogra-font: "Mogra", system-ui;
   --gudea-regular: "Gudea", sans-serif;
   --figure-caption-color: var(--primary-color);
+  --md-preview-background-color: #0d1116;
 }
 /*The navigation’s header is set to position: fixed; top: 0, which takes it out of the normal page layout. The content doesn’t reserve space for its height, so <main> starts at the top and slides underneath the banner. The main rule has a horizontal margin but no top spacing. See styles.css:67 and styles.css:11.
 
@@ -222,6 +223,10 @@ img.figure-img {
   scroll-margin-top: 13rem;
 }
 
+.footnote-target {
+  scroll-margin-top: 13rem;
+}
+
 img.figure-img:hover {
   filter: grayscale(58%);
   position: relative;
@@ -368,7 +373,7 @@ a.nav-link:hover {
   box-sizing: border-box;
 }
 
-}
+
 /**AI - make a media query button that will be bigger when it is in mobile**/
 @media (min-width: 600px) {
   button {
@@ -472,4 +477,39 @@ body.dark-mode {
   padding: 0.5rem 1rem;
   cursor: pointer;
   border-radius: 4px;
+}
+
+.pattern-example {
+  background-color: var(--background-color);
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+}
+.pattern-temp {
+  flex: 1;
+  margin-right: 1rem;
+  border: 1px solid var(--primary-color);
+  padding: 1rem;
+  width: 30%;
+}
+.pattern-md {
+  flex: 1;
+  border: 1px solid var(--primary-color);
+  padding: 1rem;
+  
+  max-width: 30%;
+}
+p.pattern-md {
+  flex: 1;
+  border: 1px solid var(--primary-color);
+  padding: 1rem;
+  text-wrap: wrap;
+  width: 27%;
+}
+.pattern-temp-md {
+  flex: 1;
+  border: 1px solid var(--primary-color);
+  padding: 1rem;
+  background-color: var(--md-preview-background-color);
+  width: 30%;
 }

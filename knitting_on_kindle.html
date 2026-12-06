@@ -38,28 +38,71 @@
     </header>
     <main class="site">
       
-   <figure class="markdownviewer-embed" style="margin:0">
-  <iframe
-    src="https://markdownviewer.org/embed/markdown-editor"
-    title="Online Markdown Editor"
-    width="100%"
-    height="720"
-    loading="lazy"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allow="clipboard-read; clipboard-write; fullscreen"
-    allowfullscreen
-    style="border:0;border-radius:12px;display:block;width:100%"
-  ></iframe>
-  <figcaption style="margin-top:6px;font:400 12px/1.5 system-ui,-apple-system,sans-serif;text-align:right;opacity:.7">
-    Powered by <a href="https://markdownviewer.org/markdown-editor?utm_source=embed&amp;utm_medium=widget&amp;utm_campaign=markdown-editor" target="_blank" rel="noopener">Markdown Editor</a>
-  </figcaption>
-</figure>
+   
+<h1>A Tale of Combining Two Hyperfixations (Fiber arts and Kindle magic)</h1>
+      <p class="fluff-content">I am fed up with looking at bright screens. School, work, grocery shopping, and now hobbies all involve screens. No matter where I turn, a glowing square will be staring back at me. I'm fed up. It's why I bought a kindle to read my books and such. The e-ink screen is much nicer on the eyes and the device dies considerably less because of the technology used to display information. <a href="https://www.youtube.com/watch?v=1qIHCUWAgh4" target="_blank" rel="noopener noreferrer">More on that here (P.S. This is my favorite youtube video ever.)</a></p><br
+      <p class="fluff-content">Ironic, considering my solution also involves the glowing screen. However, I must subject myself to the pain in order to look at the blinding rectangle less. There is also a bit of code involved too. Having <a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">VS Code</a> or any other coding IDE is important to completeing the steps in this article.</p>
+    <section class="warning">
+      <p><strong>Warning:</strong> As a forewarning, I have installed a different software on my kindle called "koreader", so the process for getting the document on to your device may be a bit different than mine. Please follo the Amazon documentation for sending epubs directly to your kindle devices. Additonally, Calibre does not send over wifi at my domicile, so I will be showing the wired method. </p>
+    </section>
+<h2>Step 1: Finding your pattern </h2>
+  <p class="fluff-content">This can be any pattern, have fun with it! If you already have a PDF, you may still want to reformat it to your liking.
+  <p class="fluff-content">If you are looking for a pattern, I recommend checking out <a href="https://www.ravelry.com/" target="_blank" rel="noopener noreferrer">Ravelry</a>. Ravelry is a social media platform for fiber artists. It has a large database of patterns, both free and paid. I have also had luck with <a href="pinterest.com" target="_blank" rel="noopener noreferrer">Pinterest</a>.
+  If not, skip to [step 5](##step 5). </p>
+  <p>I chose this really cute <a href="https://sheepandstitch.com/pattern/market-bag-knitting-pattern-and-free-video-tutorial/" target="_blank" rel="noopener noreferrer">market bag pattern</a> for this tutorial.</p>
+<h2>Step 2: Create your Markdown file</h2>
+  <p>Open a new file in VS code and create a file with the <code>.md</code> extenstion at the end. It signifies to the program that your file will be written in markdown and will be read as such.</p>
+<h2>Step 3: Split everything into headings and sub headings</h2>
+    <p class="fluff-content">You can do this however you want, but I would suggest splitting content into this hierarchy:</p>
+    <ul class="fluff-content">
+      <li>Title of pattern By Example Author</li>
+      <li>Description/Blurb</li>
+      <li>List of supplies</li>
+      <li>Size Charts (if needed)</li>
+      <li>Useful abbreviations/ tutorials</li>
+      <li>Pattern instructions</li>
+        <ul>
+          <li>Your notes</li>
+        </ul>
+      
+      <li>Pattern sections (This could be a normal chapter or section depending on the pattern or your prefrence.)</li>
+      <ul>
+          <li>Your notes</li>
+        </ul>
+    </ul>
+
+<h2>Step 4: The Scary Code</h2>
+  <p class="fluff-content">Just kidding! Markdown is very light weight and human syntax friendly. I'll show you with the hierarchy from above.</p>
+
+
 <div class="pattern-example">
-  
+  <div class="pattern-md">
+    <pre><code class="language-markdown"># Title of pattern By Example Author
+    ## Description/Blurb
+      Here's a really interesting description
+    ## List of supplies
+      - You're going to need really long needles for this one
+      - Maybe some buttons too
+    ## Size Charts (if needed)
+      >
+      >|    | x-xx cm | xx-xx cm|
+      >| --- | --- | --- |
+      >| s | 23 | 45|
+      >| m | 65 | 82 |
+      >| l | 93 | 100 |
+    ## Useful abbreviations/ tutorials
+      You should put links in here!
+    ## Pattern instructions
+      If there are no pattern sections, lose the last heading.
+    ### Pattern sections
+      Sleeves, ribbing, collars, oh my!
+
+</code></pre>
+  </div>
   <div class="pattern-temp">
   <h2 id="title-of-pattern-by-example-author">Title of pattern By Example Author</h2><h2 id="description-blurb">Description/Blurb</h2><p>Here's a really interesting description</p>
   <h2 id="list-of-supplies">List of supplies</h2><p>You're going to need really long needles for this one</p>
-  <h2 id="size-charts-if-needed-">Size Charts (if needed)</h2><blockquote>
+  <h2 id="size-charts-if-needed-">Size Charts (if needed)</h2>
   <table>
   <thead>
   <tr>
@@ -88,34 +131,66 @@
   <h2 id="pattern-instructions">Pattern instructions</h2><p>If there are no pattern sections, lose the last heading.</p>
   <h3 id="pattern-sections">Pattern sections</h3><p>Sleeves, ribbing, collars, oh my!</p>
   </div>
-  <div class="pattern-md">
-    <pre><code class="language-markdown"># Title of pattern By Example Author
-## Description/Blurb
-Here's a really interesting description
-## List of supplies
-You're going to need really long needles for this one
-## Size Charts (if needed)
->
->|    | x-xx cm | xx-xx cm|
->| --- | --- | --- |
->| s | 23 | 45|
->| m | 65 | 82 |
->| l | 93 | 100 |
-## Useful abbreviations/ tutorials
-You should put links in here!
-## Pattern instructions
-If there are no pattern sections, lose the last heading.
-### Pattern sections
-Sleeves, ribbing, collars, oh my!
-
-</code></pre>
-  </div>
+  
   <div class="pattern-temp-md">
     <zero-md src="knitting_pattern_md.md"></zero-md>
   </div>
 </div>
-</blockquote>
+  <p class="fluff-content">It's scarier saying someone is going to have to learn a new language, but it's like learning a new way to format notes! You're reading something origingally written in markdown right now. 
+</p>
+  <section class="tip">
+    <p><strong>A note on images: </strong>For creating epubs, it is best to put in vector files <code>.svg</code> because those images are made up of a bunch of infinitely scaleable points (vectors). Normally, images are made of pixels (rasters), which can degrade the image pretty easily if it gets stretched out or zoomed in very closely. For project images, it may be unavoidable and you will have to use a rastered image.<a href="#img">[img]</a></p>
+    <br>
+    <p>I like to use vectors for lace charts, line diagrams, stitch keys <a href="#stk">[stk]</a>, and construction instructions (if able). <a href="https://picsvg.com/">This is a very basic free one</a> I like to use that works in a pinch with only one color. If you don't like the first result, keep playing with the filters.</p>
+  </section>
+  <p class="fluff-content">For extra formatting content, <a href="https://www.markdownguide.org/basic-syntax/">this is the link to the documentation</a>.</p>
+  <section class="metadata">
+    <h3>Metadata</h3>
+    <p class="fluff-content">Metadata is kind of boring for most people, but if you want searchabilty, it is a necessary evil. We're going to put a basic YAML serialization in our document. YAML is a format for metadata that is easy for humans to read.  Here's a template to put at the very top of your markdown file:</p>
+    
+    <p class="fluff-content"><code>
+      ---<br>
+      title: "My Pattern Title"<br>
+      author: "Jane Doe"<br>
+      ---
+      </code></p>
+    <p class="fluff-content"> I have the most important parts written in the example. This is the most basic YAML setup. If you wish to add more information, look in the footnotes.<a href="#meta">[meta]</a></p>
+  </section>
+  <h2>Step 5: The Actual Scary Code</h2>
+   <p class="fluff-content">Open terminal in your computer and type in <code>brew install pandoc</code><a href="#hb">[hb]</a>.This should install a trusted software to convert your markdown files.
+    Once installed, this is your command template: 
+    <code>pandoc yourfile.md -o yourbook.epub --toc --epub-cover-image=cover.jpg</code>.</p>
+      <section class="warning">
+        <p><strong>Warning:</strong> Everthing must be in the same folder!
+      </section>
+    <p>Let's look at the structure of the command. It calls pandoc, lists the original markdown file followed by an open command, and the file name for the new epub follows that. After the new file name a few things are declared. <code>-toc</code> generates a table of contents for your epub and <code>--epub-cover-image=cover.jpg</code> sets a 'book' cover.</p>
+  <h2>Step 6: Calibre</h2>
+  <p class="fluff-content">If you don't have it already, download it. Even if you're not actually following the tutorial. It's an amazing personal library resource. 
+  </p>
+  <p>Exit Koreader on your device and plug it in to your computer. Connect to the documents folder via the <code>Connect/share</code> button. Select the device you own from the menu and send ONE copy of the file (the epub) to the documents folder on your device. You should be able to select just the epub file.</p>
 
+  <h3>Footnotes</h3>
+  <!--he footnote links link up too high under the header--->
+  <p id="meta" class="footnote-target"> [meta] I'll provide a template for one, but here's a link for another <a href="https://pandoc.org/demo/example33/11.1-epub-metadata.html">YAML example</a> and a <a href="https://www.uv.es/wiki/pandoc_manual_2.7.3.wiki?170">pandoc manual from Universitat de Valencia</a></p>
+<blockquote><code>
+--- <br>
+title: "My Pattern Title"<br>
+author: "Jane Doe"<br>
+lang: en-US<br>
+date: "2026-11-24"<br>
+rights: "© 2026 Jane Doe"<br>
+cover-image: cover.jpg<br>
+css: styles.css<br>
+toc: true <br>
+toc-depth: 4 <br>
+toc-title: "Table of Contents"<br>
+---</code>
+```</blockquote>
+<!---https://quarto.org/docs/reference/formats/epub.html look at this later toc depth--->
+  <p>CSS is a special can of worms I would love to get into, however that is a completely different article. </p>
+  <p id="hb" class="footnote-target"> [hb] Homebrew is a package manager for macOS.</p>
+  <p id="stk" class="footnote-target"> [stk] <a href="https://stitchfiddle.com/">Stitch Fiddle</a> is a great resource for creating your own charts with personalized stitch keys for each chart.</p>
+  <p id="img" class="footnote-target"> [img] If you would like more information on vectors versus rasters, <a href="https://www.geeksforgeeks.org/computer-graphics/vector-vs-raster-graphics/">this link</a> should provide image examples and a deeper explanation.</p>
 
     </main>
   <footer>

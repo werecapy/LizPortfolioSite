@@ -2,7 +2,8 @@
 ## Description/Blurb
 Here's a really interesting description
 ## List of supplies
-You're going to need really long needles for this one
+ - You're going to need really long needles for this one
+ - Maybe some buttons too
 ## Size Charts (if needed)
 >
 >|   | x-xx cm | xx-xx cm|

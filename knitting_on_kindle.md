@@ -102,11 +102,11 @@ Exit Koreader on your device and plug it in to your computer. Connect to the doc
 
 
 
-## Last Step [^1]
+## Last Step [^ai]
 
 ## Footnotes
-[^1]: This article was written with the assistance of GenAI for techincal coding aspects outside of the writer's knowledge. 
-[^2]: IF YOU DO NOT HAVE HOMEBREW INSTALLED, THIS WILL NOT WORK. Run ```/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"``` before all of this. Hit enter to execute the command.
+[^ai]: This article was written with the assistance of GenAI for techincal coding aspects outside of the writer's knowledge. 
+[^hb]: IF YOU DO NOT HAVE HOMEBREW INSTALLED, THIS WILL NOT WORK. Run ```/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"``` before all of this. Hit enter to execute the command.
 
 [^stk]: [Stitch Fiddle](stitchfiddle.com) is a great resource for creating your own charts with personalized stitch keys for each chart.
 
