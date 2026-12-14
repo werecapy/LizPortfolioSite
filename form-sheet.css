@@ -1606,7 +1606,7 @@ pre code {
   border-color: #dee2e6;
 }
 .table-dark {
-  color: #fff;
+  color: #211c1c;
   background-color: #212529;
 }
 .table-dark td,
@@ -1695,6 +1695,8 @@ pre code {
   border-radius: 0.25rem;
   ;
 }
+
+
 @media screen and (prefers-reduced-motion: reduce) {
   .form-control {
     transition: none;
@@ -8202,4 +8204,41 @@ button.send {
 button:hover {
   background-color: var(--highlight-color);
   color: var(--primary-color);
+}
+
+body.dark-mode .form-control {
+  color: var(--primary-color);
+  background-color: #29231f;
+  border-color: var(--highlight-color);
+}
+
+body.dark-mode .form-control:focus {
+  color: var(--primary-color);
+  background-color: #29231f;
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 0.2rem rgba(62, 96, 218, 0.25);
+}
+
+body.dark-mode .form-control::placeholder {
+  color: #b8b0a7;
+}
+
+body.dark-mode .form-control:disabled,
+body.dark-mode .form-control[readonly] {
+  color: #b8b0a7;
+  background-color: #211c1c;
+}
+
+body.dark-mode .input-group-text {
+  color: var(--primary-color);
+  background-color: #29231f;
+  border-color: var(--highlight-color);
+}
+
+body.dark-mode .input-group-text.bg-white {
+  background-color: #29231f !important;
+}
+
+body.dark-mode .form-check-input {
+  accent-color: var(--secondary-color);
 }

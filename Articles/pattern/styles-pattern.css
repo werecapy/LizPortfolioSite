@@ -1,0 +1,48 @@
+.root {
+    --primary-color: #f0f0f0;
+    --secondary-color: #333333;
+    --accent-color: #ff6600;
+
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--secondary-color);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Row instructions */
+p {
+  margin: 0 0 0.6em 0;
+  line-height: 1.4;
+}
+
+/* Bold row labels stay on the same line as text */
+strong {
+  font-weight: bold;
+}
+
+/* Keep headings with the content that follows */
+h1, h2, h3 {
+  page-break-after: avoid;
+}
+
+/* Callout for notes and tips */
+blockquote {
+  margin: 1em 0;
+  padding: 0.5em 1em;
+  border-left: 3px solid #999;
+}
+
+/* Avoid awkward splitting of tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+tr {
+  page-break-inside: avoid;
+}
+

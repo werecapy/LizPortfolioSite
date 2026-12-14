@@ -8,6 +8,7 @@
   --mogra-font: "Mogra", system-ui;
   --gudea-regular: "Gudea", sans-serif;
   --figure-caption-color: var(--primary-color);
+  --md-preview-background-color: #0d1116;
 }
 /*The navigation’s header is set to position: fixed; top: 0, which takes it out of the normal page layout. The content doesn’t reserve space for its height, so <main> starts at the top and slides underneath the banner. The main rule has a horizontal margin but no top spacing. See styles.css:67 and styles.css:11.
 
@@ -222,6 +223,18 @@ img.figure-img {
   scroll-margin-top: 13rem;
 }
 
+.anchor-heading {
+  scroll-margin-top: 13rem;
+}
+
+.footnote-target {
+  scroll-margin-top: 13rem;
+}
+
+.footnote-reference {
+  scroll-margin-top: 13rem;
+}
+
 img.figure-img:hover {
   filter: grayscale(58%);
   position: relative;
@@ -304,6 +317,32 @@ textarea {
 
   font-family: var(--gudea-regular);
 }
+
+.knitting-page {
+  font-family: var(--gudea-regular);
+}
+
+.knitting-page h1,
+.knitting-page h2,
+.knitting-page h3,
+.knitting-page h4,
+.knitting-page h5,
+.knitting-page h6 {
+  font-family: var(--mogra-font);
+}
+
+.knitting-page pre,
+.knitting-page code {
+  font-family: monospace;
+}
+
+.knitting-page button,
+.knitting-page input,
+.knitting-page select,
+.knitting-page textarea {
+  font-family: inherit;
+}
+
 @media (min-width: 600px) {
   /**ai output -make a centered grid for my faux buttons**/
   .hero-buttons {
@@ -368,7 +407,7 @@ a.nav-link:hover {
   box-sizing: border-box;
 }
 
-}
+
 /**AI - make a media query button that will be bigger when it is in mobile**/
 @media (min-width: 600px) {
   button {
@@ -458,18 +497,129 @@ button:hover {
 /*how do I make a dark mode?*/
 body.dark-mode {
   --background-color: #352f27;
-  --secondary-color: #3e60da;
+  --secondary-color: #b0bce6;
   --primary-color: #e7e5e4;
   --highlight-color: #5d554c;
   --figure-caption-color: var(--primary-color);
 }
 
-.theme-toggle {
+#theme-toggle {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 1100;
   display: flex;
-  align-items: right;
-  top: 1rem;
-  right: 1rem;
-  padding: 0.5rem 1rem;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: 0;
+  font-size: 1.5rem;
+  line-height: 1;
+  text-align: center;
   cursor: pointer;
-  border-radius: 4px;
+  border-radius: 50%;
+}
+/*the headers in the pattern example need to be wrapped too*/
+.pattern-example {
+  background-color: var(--background-color);
+  padding: 1rem;
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  min-width: 0;
+}
+
+.pattern-example > * {
+  box-sizing: border-box;
+  min-width: 0;
+  height: 32rem;
+  margin: 0;
+  overflow: auto;
+}
+
+.pattern-example h1,
+.pattern-example h2,
+.pattern-example h3 {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.pattern-temp {
+  border: 1px solid var(--primary-color);
+  padding: 1rem;
+}
+
+.pattern-md {
+  border: 1px solid var(--primary-color);
+  padding: 1rem;
+}
+
+.language-markdown {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+
+}
+.pattern-temp-md {
+  border: 1px solid var(--primary-color);
+  padding: 1rem;
+  background-color: var(--md-preview-background-color);
+}
+
+.pattern-example-controls {
+  display: none;
+}
+
+@media (max-width: 600px) {
+  .pattern-example {
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .pattern-example::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pattern-example > * {
+    flex: 0 0 100%;
+    height: 26rem;
+    scroll-snap-align: start;
+  }
+
+  .pattern-example-controls {
+    display: flex;
+  }
+}
+
+
+/*prompt: put the text of the body in the center of the page*/
+.page_layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+}
+
+.page_layout > main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  width: 100%;
+  max-width: 70rem;
+  margin: 0;
+}
+
+.sidebar {
+  background-color: var(--background-color);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+p.article {
+  text-wrap: wrap;
 }
