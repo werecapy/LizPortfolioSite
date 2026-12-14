@@ -1,8 +1,8 @@
-* Bootstrap v4.1.3 (https://getbootstrap.com/)
+/* Bootstrap v4.1.3 (https://getbootstrap.com/)
  * Copyright 2011-2018 The Bootstrap Authors
  * Copyright 2011-2018 Twitter, Inc.
- * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)
- */:root {
+ * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)*/
+ :root {
     --primary-color: #111D4A;
   --secondary-color: #64463f;
   --background-color: #FAE3C6;
@@ -11,8 +11,8 @@
   --figure-caption-color: #0e4749;
   --mogra-font: "Mogra", system-ui;
   --gudea-regular: "Gudea", sans-serif;
-
 }
+
 *,
 ::after,
 ::before {

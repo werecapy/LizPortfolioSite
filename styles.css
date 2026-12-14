@@ -441,7 +441,7 @@ a.nav-link:hover {
 
 .contact-field {
   display: grid;
-  gap: 0.4rem;
+  gap: 0.75rem;
 }
 
 .contact-field label,
@@ -449,6 +449,7 @@ a.nav-link:hover {
   color: var(--primary-color);
   font-size: 1.125rem;
   font-weight: 700;
+  font-family: var(--mogra-font);
 }
 
 .contact-field input,
@@ -503,6 +504,7 @@ a.nav-link:hover {
 .contact-submit {
   justify-self: start;
   min-width: 8rem;
+  margin-bottom: 2rem;
   padding: 0.75rem 1.25rem;
   border: 1px solid var(--primary-color);
   background-color: var(--secondary-color);
@@ -607,9 +609,8 @@ body.dark-mode {
   right: 1.5rem;
   bottom: 1.5rem;
   z-index: 1100;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  display: grid;
+  place-items: center;
   width: 3.5rem;
   height: 3.5rem;
   padding: 0;
